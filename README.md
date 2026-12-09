@@ -92,8 +92,4 @@ The knowledge base contains selected pages rather than the complete NIST publica
 
 Another limitation is that retrieving the most relevant chunks does not guarantee that every relevant passage will be included in the generated answer.
 
-## Conclusion
 
-This project gave me practical experience building a RAG application, from PDF processing and text chunking to embedding generation, vector search, and language model integration.
-
-It also helped me better understand the relationship between document retrieval and answer quality.  RAG can definitely be crucial in making technical reference documents easier to search and understand.
