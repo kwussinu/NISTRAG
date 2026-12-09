@@ -1,0 +1,21 @@
+[project]
+name = "proj4-zero-trust"
+version = "0.1.0"
+requires-python = ">=3.13"
+dependencies = [
+    "chromadb>=1.5.9",
+    "gradio>=6.32.0",
+    "openai>=3.51.0",
+    "pandas>=3.1.1",
+    "plotly>=7.1.0",
+    "pymupdf>=2.1",
+    "python-dotenv>=1.2.4",
+    "scikit-learn>=1.9.1",
+    "tiktoken>=0.14.0",
+    "umap-learn>=0.6.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
